@@ -1,8 +1,8 @@
-// Variables globales
+
 let todosLosPersonajes = [];
 const urlBase = "https://cdn.thesimpsonsapi.com/500";
 
-// Funciones de Listado y Buscador
+
 const limpiar = () => {
     const divTarjetas = document.getElementById("tarjetas");
     divTarjetas.innerHTML = "";
