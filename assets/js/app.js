@@ -90,6 +90,13 @@ const abrirModal = (p) => {
     spanGenero.innerText = p.gender;
     const spanOcupacion = document.getElementById("mOcupacion");
     spanOcupacion.innerText = p.occupation;
+    const spanEstado = document.getElementById("mEstado");
+    spanEstado.innerText = p.status;
+    const spanFrase = document.getElementById("mFrase");
+    spanFrase.innerText = (p.phrases && p.phrases.length > 0) ? p.phrases[0] : "No tiene frase.";
+
+
+
     const divModal = document.getElementById("modalPersonaje");
     const ventanaModal = new bootstrap.Modal(divModal);
     ventanaModal.show();
