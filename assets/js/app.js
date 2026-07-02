@@ -28,7 +28,7 @@ const dibujarTarjetas = (lista) => {
                         <h5 class="card-title">${p.name}</h5>
                         <p class="card-text"><strong>Ocupación:</strong> ${p.occupation}</p>
                         <p class="card-text"><strong>Estado:</strong> ${p.status}</p>
-                        <button class="btn btn-success">Ver detalle</button>
+                       <button class="btn btn-success" onclick="traerUnPersonaje(${p.id})">Ver detalle</button>
                     </div>
                 </div>
             </div>
