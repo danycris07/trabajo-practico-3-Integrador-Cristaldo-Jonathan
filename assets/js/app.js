@@ -73,11 +73,12 @@ const traerUnPersonaje = async (id) => {
     try {
         let respuesta = await fetch("https://thesimpsonsapi.com/api/characters/" + id);
         let datos = await respuesta.json();
-        abrirModal(datos); // Acá ya llamás a la función que vamos a crear en el siguiente commit
+        abrirModal(datos); 
     } catch (error) {
         alert("Error al buscar detalle.");
     }
 };
+
 const abrirModal = (p) => {
     const spanNombre = document.getElementById("mNombre");
     spanNombre.innerText = p.name;
@@ -89,11 +90,6 @@ const abrirModal = (p) => {
     spanGenero.innerText = p.gender;
     const spanOcupacion = document.getElementById("mOcupacion");
     spanOcupacion.innerText = p.occupation;
-    const spanEstado = document.getElementById("mEstado");
-    spanEstado.innerText = p.status;
-    const spanFrase = document.getElementById("mFrase");
-    spanFrase.innerText = (p.phrases && p.phrases.length > 0) ? p.phrases[0] : "No tiene frase.";
-
     const divModal = document.getElementById("modalPersonaje");
     const ventanaModal = new bootstrap.Modal(divModal);
     ventanaModal.show();
